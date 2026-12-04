@@ -5,7 +5,7 @@ Founder-engineer. I build AI products, full-stack Laravel apps and automation. S
 
 **Name:** Osama Ibrahim
 **Company:** The Test Advantage
-**Location:** {{LOCATION}} (confirm)
+**Location:** South Africa
 **Website:** https://osamaibrahim1988.github.io  (https://osamaibrahim1988.github.io)
 **Social:** https://www.linkedin.com/in/osama-ibrahim-3019797a
 **Public email:** osamaibrahim@thetestadvantage.com
