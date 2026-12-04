@@ -1,44 +1,48 @@
 # Osama Ibrahim
 
-**Founder-engineer: AI products, full-stack Laravel, automation**
+**Founder-engineer: Laravel, data, AI agents**
 
-I build and run software products end to end, from database design to the pricing page.
-Since 2021 I have built The Test Advantage, an AI Digital SAT prep platform, on my own; it has had paying customers since 2026.
-I lead a team of AI agents that plan, build, review and test with me, so a one-person team ships like a small company.
+I build and run [The Test Advantage](https://osamaibrahim1988.github.io/work/test-advantage/), a Digital SAT and ACT-style prep platform with 350,000+ users in 2026 (GA4). I started it in 2021 and wrote most of its software, on PHP 7.4 and an older server, while paying students use it. Paying customers since 2026.
+
+I also lead AI coding agents on client builds. Each agent works on its own branch with a narrow brief; I review every change and merge only when the full suite passes.
 
 ---
 
-## What I build
+## The business
 
-- **AI tutors and agents:** an AI tutor with a face and voice that explains answers step by step, a WhatsApp agent that answers enquiries from a facts base and hands off to a human, and MCP servers that let an owner run the business from an AI assistant with dry runs and approval gates.
-- **Pricing and growth systems:** a block-based pricing page builder with A/B tests by country, a site-wide offer engine, and a cancel flow with offers, pause, payment recovery and win-back.
-- **Automation pipelines:** a lesson-video pipeline (script, voice, animation, upload), content tagging and checking across large question banks, SEO submission by API, and follow-up email by visitor type.
-- **Admin AI tooling:** tools that let AI assistants edit content and settings safely, with previews, confirm flags and an audit log.
+| | |
+|---|---|
+| Building since | 2021 |
+| Paying customers since | 2026 |
+| Users in 2026 | 350,000+ (GA4, Jan 1 to Dec 3) |
+| Growth on 2025 | 2.5x (GA4: 142,913 to 353,897) |
+| Countries, last 90 days | 190+ (GA4) |
 
 ## Featured work
 
-| Project | Business problem solved | Impact | Stack |
+Each case study covers the limits I worked under, the option I turned down, what broke, and the numbers with their source.
+
+| Project | The problem | What happened | Stack |
 |---|---|---|---|
-| [The Test Advantage](https://osamaibrahim1988.github.io/work/test-advantage/) | A tutor's teaching does not scale past one room | Online platform that teaches, tests and keeps students coming back; 12,000+ registered accounts, 130+ active subscribers, 350,000+ users in 2026 (GA4) | Laravel, MySQL, Stripe, PostHog |
-| [Mr. O AI tutor](https://osamaibrahim1988.github.io/work/test-advantage/#ai-tutor) | Students get stuck between tutor sessions | Explains the "why", draws on screen, offers a similar question | Laravel, LLM APIs, text to speech |
-| [Adaptive tests and band ladder](https://osamaibrahim1988.github.io/work/test-advantage/#adaptive) | Students do not know their level or next step | Tests adjust to the student; each skill shows a 1 to 7 band and the gap to the next one; bands fitted from 1,876 calibrated items | Laravel, IRT-style scoring |
-| [Churn Saver](https://osamaibrahim1988.github.io/work/churn-saver/) | A paid cancel-flow tool cost money each month and could not be shaped | Own cancel flow with offers, pause, failed-payment recovery and win-back; replaced a paid tool of about $300 a month | Laravel, Stripe |
-| [Pricing Page Builder](https://osamaibrahim1988.github.io/work/pricing-builder/) | Every pricing change needed a developer | Owner builds pricing pages from blocks and A/B tests them by country | Laravel, Alpine.js |
-| [Business MCP server](https://osamaibrahim1988.github.io/work/mcp-server/) | Admin work was slow and spread across many screens | Owner runs content, pricing and reports from an AI assistant, with dry runs and approval tokens | PHP, MCP |
-| [WhatsApp AI agent](https://osamaibrahim1988.github.io/work/whatsapp-agent/) | Parent enquiries arrive at all hours | Answers from a facts base, never talks over the owner, remembers each contact's stage | Laravel, WhatsApp API, LLM APIs |
-| [Tutor portal and progress reports](https://osamaibrahim1988.github.io/work/tutor-portal/) | Tutors tracked classes and homework by hand | Classes, homework, live monitor, attendance and automatic progress reports to students and parents | Laravel, MySQL |
-| [Lesson-video pipeline](https://osamaibrahim1988.github.io/work/video-pipeline/) | Video lessons took days each | Lesson in, two-voice episode, thumbnails and Shorts out, published on a schedule; 1,378 lesson videos on the site | Python, Remotion, text to speech |
-| [SEO and speed](https://osamaibrahim1988.github.io/work/seo-speed/) | Pages were slow and under-indexed | Server response cut from about 0.45 s to about 0.22 s; Korean companion pages; 1,198 published articles including 42 in Korean; visitors from 190+ countries | Laravel, PHP-FPM, IndexNow |
-| [Polearina studio platform](https://osamaibrahim1988.github.io/work/polearina/) | A fitness studio needed booking, credits, shop and courses in one system it can run alone | Built with an AI-agent team; 560 automated tests passing | Laravel 13, Filament, MySQL |
-| [QuietMic](https://osamaibrahim1988.github.io/work/quietmic/) | Paid noise removal for calls costs money and needs a GPU | Free, CPU-only noise and echo removal for any call app; open source | Python, ONNX audio model |
+| [Churn Saver](https://osamaibrahim1988.github.io/work/churn-saver/) | Churnkey costs about $300 a month, and nobody had ever been asked why they cancelled | Own cancel flow with capped, rule-based offers, pause, card recovery and win-back; 256-check harness; every uploaded file checksum-verified | Laravel, Stripe |
+| [Adaptive tests and band ladder](https://osamaibrahim1988.github.io/work/adaptive-tests/) | One score does not tell a student what to do next | 7-band scale anchored on 1,876 College Board items, fitted on 322 adaptive tests; unfinished tests dropped because they skewed low scores | Laravel, Python |
+| [Business MCP server](https://osamaibrahim1988.github.io/work/mcp-server/) | One person runs an admin panel of about 1,150 routes | 200+ tools for an AI assistant, behind dry runs, row limits and approval tokens | PHP, MCP |
+| [SEO and speed](https://osamaibrahim1988.github.io/work/seo-speed/) | PHP ran as CGI with no OPcache and no server backups | Origin first byte from about 0.45 s to 0.22 s, phone first paint on posts from about 4 s to 2 s, daily backups | PHP-FPM, OPcache, IndexNow |
+| [Mr. O AI tutor](https://osamaibrahim1988.github.io/work/ai-tutor/) | Students get stuck when no tutor is online | Explains the why, marks the screen, offers a similar question; the answer key stays on the server | Laravel, DeepSeek, text to speech |
+| [WhatsApp AI agent](https://osamaibrahim1988.github.io/work/whatsapp-agent/) | Parents message at all hours | Answers from a facts base, goes quiet when the owner replies; server-side memory after the AI used its memory tool in 4 of 200 runs | Laravel, WhatsApp Cloud API |
+| [Pricing page builder](https://osamaibrahim1988.github.io/work/pricing-builder/) | Every price change needed a developer | Block pages and A/B tests by country; country pricing live since Aug 2026 | Laravel, PostHog |
+| [Tutor portal and progress reports](https://osamaibrahim1988.github.io/work/tutor-portal/) | Tutors tracked homework in chats and sheets | Live monitor for 30 students; reports after every 3 adaptive tests, launched in dry run | Laravel, MySQL |
+| [Lesson video factory](https://osamaibrahim1988.github.io/work/video-pipeline/) | A hand-made lesson video took days | Lesson in, two-voice animated episode, thumbnails and Shorts out, on a daily schedule | Python, Remotion |
+| [Fitness studio platform](https://osamaibrahim1988.github.io/work/polearina/) (client) | One system for booking, credits, shop and courses | Built by AI agents under review; 560 tests passing; a double-refund risk fixed with two-phase refunds | Laravel 13, Filament |
+| [QuietMic](https://osamaibrahim1988.github.io/work/quietmic/) | Paid noise removal costs money every month | CPU-only noise and echo removal for any call app | Python, ONNX |
 
 ## How I work
 
-- **AI-agent build team.** One lead agent plans and reviews; builder agents each work in their own git branch and only in the files their brief names. Builders never merge their own work.
-- **Tests first-class.** Every feature ships with feature tests, and the full suite must pass before merge. On Polearina that is 560 tests and 5,701 assertions.
-- **Separate reviews.** Code review, gap checks against the plan, and browser tests run as their own steps, and findings are fixed with a test that proves the fix.
-- **Safe changes to live systems.** Pull the live file, compare checksums, back up, deploy, then verify the page and the logs.
-- **Measure, then decide.** GA4, PostHog and Clarity together, with numbers stated next to their source.
+- **Incidents become rules.** A deploy built on my local code copy blanked the live dashboard on Sep 26, 2026. Since then I build on files pulled from the live server and compare checksums before and after upload.
+- **Money paths get tested first.** Review found a refund that could pay twice on retry; I moved the gateway call out of the database transaction and added an idempotency key.
+- **Risky features launch in dry run.** Parent progress reports ran read-only on live data first, with a write listener that recorded zero writes.
+- **Independent review.** On the studio platform, review found 38 issues (3 blockers) in code whose own tests passed.
+- **Numbers carry their source.** GA4 for traffic, the site database for accounts, and "not measured yet" where that is the truth.
 
 ## Tech stack
 

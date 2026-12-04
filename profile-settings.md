@@ -1,12 +1,12 @@
 # GitHub profile settings (paste by hand)
 
 **Bio (under 160 chars):**
-Founder-engineer. I build AI products, full-stack Laravel apps and automation. Solo builder of The Test Advantage, an AI Digital SAT prep platform.
+Founder-engineer. I build and run The Test Advantage, a test-prep platform with 350,000+ users in 2026. Laravel, data, AI agents.
 
 **Name:** Osama Ibrahim
 **Company:** The Test Advantage
 **Location:** South Africa
-**Website:** https://osamaibrahim1988.github.io  (https://osamaibrahim1988.github.io)
+**Website:** https://osamaibrahim1988.github.io
 **Social:** https://www.linkedin.com/in/osama-ibrahim-3019797a
 **Public email:** osamaibrahim@thetestadvantage.com
 
